@@ -5,7 +5,7 @@
 </picture>
 
 - I build AI agents and the checks that keep them in line. I do that in my own time, every day.
-- Platform engineer by day, with a Swiss federal diploma in cyber security. I look after client infrastructure and defend it: hardening, incident response, backups.
+- Platform engineer by day, with two Professional Bachelor degrees, in information technology and cyber security. I look after client infrastructure and defend it: hardening, incident response, backups.
 - My homelab is where it comes together. It's all code, agents help run it, and nothing goes live without my OK.
 
 <dl>
